@@ -1,4 +1,4 @@
-# Khodamooz Zaban Halo
+# Khodamooz Zaban Holo
 
 An Android app preview shared as a portfolio artifact. This repository contains the APK provided for publication; the application source code is not included.
 
