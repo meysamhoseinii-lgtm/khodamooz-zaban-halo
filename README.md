@@ -8,7 +8,8 @@ An Android app preview shared as a portfolio artifact. This repository contains 
 
 ## Notes
 
-- The APK was supplied by the project owner.
+- The app's Persian name is «خودآموز زبان هلو».
+- The APK filename preserves the original uploaded build filename.
 - App features, build reproducibility, and installation behavior have not been independently verified.
 - No source files, backend configuration, or credentials are published in this repository.
 - No open-source license is provided; all rights remain with the owner.
